@@ -1,0 +1,9 @@
+{
+  "name": "youtubePlay",
+  "displayName": "youtubePlay",
+  "extra": {
+    "eas": {
+      "projectId": "eb2c3cb7-261a-4907-8526-e5d768de6f1a"
+    }
+  }
+}
